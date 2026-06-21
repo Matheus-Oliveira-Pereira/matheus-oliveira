@@ -66,7 +66,17 @@ export const skills = [
   { name: 'GitLab', category: 'tools' },
 ]
 
-export const projects = []
+export const projects = [
+  {
+    name: 'Projeto Base',
+    description:
+      'Boilerplate full stack com autenticação JWT, sistema de permissões granular, auditoria automática, notificações em tempo real via WebSocket, paginação server-side e suporte a tema claro/escuro.',
+    tech: ['Java 17', 'Spring Boot', 'React', 'TypeScript', 'PostgreSQL', 'SCSS'],
+    image: 'projeto-1',
+    github: 'https://github.com/Matheus-Oliveira-Pereira/projeto-base',
+    demo: null,
+  },
+]
 
 export const navLinks = [
   { label: 'Início', href: '#inicio' },

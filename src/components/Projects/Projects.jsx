@@ -3,6 +3,14 @@ import ScrollReveal from '../ScrollReveal/ScrollReveal'
 import { projects } from '../../data/personalData'
 import styles from './Projects.module.css'
 
+const images = import.meta.glob('../../assets/*.{png,jpg,jpeg,webp}', { eager: true })
+
+function getImage(key) {
+  if (!key) return null
+  const match = Object.entries(images).find(([path]) => path.includes(key))
+  return match ? match[1].default : null
+}
+
 export default function Projects() {
   return (
     <section id="projetos" className={styles.projects} aria-label="Projetos">
@@ -43,6 +51,11 @@ export default function Projects() {
                   whileHover={{ y: -6 }}
                   transition={{ duration: 0.2 }}
                 >
+                  {getImage(project.image) && (
+                    <div className={styles.imageWrapper}>
+                      <img src={getImage(project.image)} alt={`Preview de ${project.name}`} className={styles.image} loading="lazy" />
+                    </div>
+                  )}
                   <h3 className={styles.projectName}>{project.name}</h3>
                   <p className={styles.projectDesc}>{project.description}</p>
                   {project.tech && (
