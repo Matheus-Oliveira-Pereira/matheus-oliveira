@@ -5,6 +5,7 @@ import styles from './Skills.module.css'
 
 const categoryLabels = {
   frontend: 'Front-end',
+  mobile: 'Mobile',
   backend: 'Back-end',
   tools: 'Ferramentas',
 }

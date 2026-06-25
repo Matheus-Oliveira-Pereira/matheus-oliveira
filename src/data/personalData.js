@@ -57,6 +57,8 @@ export const skills = [
   { name: 'CSS', category: 'frontend' },
   { name: 'Sass', category: 'frontend' },
   { name: 'CSS-in-JS', category: 'frontend' },
+  { name: 'React Native', category: 'mobile' },
+  { name: 'Expo', category: 'mobile' },
   { name: 'Java', category: 'backend' },
   { name: 'Spring Boot', category: 'backend' },
   { name: 'REST API', category: 'backend' },
@@ -74,6 +76,15 @@ export const projects = [
     tech: ['Java 17', 'Spring Boot', 'React', 'TypeScript', 'PostgreSQL', 'SCSS'],
     image: 'projeto-1',
     github: 'https://github.com/Matheus-Oliveira-Pereira/projeto-base',
+    demo: null,
+  },
+  {
+    name: 'Hub Feat Creators',
+    description:
+      'Sistema de gestão de assessoria de influenciadores. Centraliza cadastro de creators e marcas, gera media kits profissionais em PDF e extrai insights de redes sociais via IA (Claude Vision).',
+    tech: ['Java 17', 'Spring Boot', 'React', 'TypeScript', 'PostgreSQL', 'Claude API'],
+    image: 'projeto-2',
+    github: 'https://github.com/Matheus-Oliveira-Pereira/hub-feat-creators-4.0',
     demo: null,
   },
 ]
